@@ -41,7 +41,7 @@ The manager updates itself and the game servers from this page. A running server
 
 The server listens on port 8850. The connection is not encrypted yet, so use it on your home network only.
 
-The first two numbers of the game and the server must match: a 2.8 game can join any 2.8 server.
+A game joins a server of its own line (the first two numbers) that is not newer than the game itself: a 2.8.5 server lets in 2.8.5 and newer 2.8 games. Older games are kept out until they update, which the PC game does by itself.
 
 ## Checking a download
 
